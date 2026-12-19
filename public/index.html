@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>إنت شبه أنهي نوع قهوة؟ — اختبار سريع</title>
+<meta name="description" content="٦ أسئلة سريعة، والنتيجة تطلعلك في نص دقيقة. من غير تسجيل ولا انتظار.">
+<link rel="canonical" href="https://qahwa-quiz.yaqeen-studio.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="اختبار القهوة">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="إنت شبه أنهي نوع قهوة؟">
+<meta property="og:description" content="٦ أسئلة سريعة، والنتيجة تطلعلك في نص دقيقة. من غير تسجيل.">
+<meta property="og:url" content="https://qahwa-quiz.yaqeen-studio.workers.dev/">
+<meta property="og:image" content="https://qahwa-quiz.yaqeen-studio.workers.dev/img/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://qahwa-quiz.yaqeen-studio.workers.dev/img/cover.png">
+<meta name="theme-color" content="#F7F1E8">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<style>:root{
+  --bg:#F7F1E8; --ink:#2A1A12; --muted:#7C6656; --card:#FFFDF9;
+  --accent:#A85B2B; --accent-soft:#EFDCC6; --line:#E8DCCD; --gold:#C08A3E;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans Arabic","Noto Kufi Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px;line-height:1.75;-webkit-text-size-adjust:100%;
+}
+.wrap{max-width:520px;margin:0 auto;padding:22px 18px 44px;min-height:100vh;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-bottom:18px}
+.brand svg{width:22px;height:22px;color:var(--accent)}
+h1,h2{font-family:"Noto Kufi Arabic","Noto Sans Arabic",system-ui,sans-serif;font-weight:800;line-height:1.5;margin:0;letter-spacing:0}
+h1{font-size:26px}
+h2{font-size:22px}
+p{margin:0}
+.screen{display:none;flex:1;flex-direction:column}
+.screen.on{display:flex}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 20px;text-align:center;box-shadow:0 2px 0 rgba(42,26,18,.03)}
+.hero .cup{width:78px;height:78px;margin:0 auto 12px;color:var(--accent)}
+.hero h1{margin-bottom:10px}
+.hero p{color:var(--muted);font-size:16px}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+  min-height:56px;border-radius:16px;border:0;font:inherit;font-weight:700;font-size:17px;
+  background:var(--accent);color:#fff;cursor:pointer;padding:12px 16px;text-decoration:none;
+  transition:transform .08s ease,opacity .15s ease;
+}
+.btn:active{transform:scale(.985)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.small{min-height:48px;font-size:15.5px;border-radius:14px}
+.btn.wide{margin-top:14px}
+.stack{display:flex;flex-direction:column;gap:10px}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:16px}
+.progress{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-size:13px;color:var(--muted)}
+.bar{flex:1;height:7px;border-radius:99px;background:var(--accent-soft);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s ease}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 18px;flex:1;display:flex;flex-direction:column}
+.qcard h2{font-size:22px;margin-bottom:18px}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{
+  text-align:right;background:#fff;border:1.5px solid var(--line);border-radius:16px;
+  padding:15px 16px;font:inherit;font-size:16px;line-height:1.6;color:var(--ink);
+  cursor:pointer;min-height:58px;display:flex;align-items:center;
+}
+.opt:active{border-color:var(--accent);background:var(--accent-soft)}
+.back{margin-top:16px;align-self:flex-start;background:none;border:0;color:var(--muted);font:inherit;font-size:14px;padding:6px 2px;cursor:pointer}
+.result{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 20px;text-align:center}
+.result .cup{width:84px;height:84px;margin:0 auto 8px;color:var(--accent)}
+.kicker{font-size:13px;color:var(--muted);margin-bottom:4px}
+.result h1{font-size:28px;margin-bottom:8px}
+.result .tag{color:var(--accent);font-weight:700;font-size:16.5px;margin-bottom:14px}
+.result .desc{text-align:right;color:#3B2A20;font-size:16px;line-height:1.85}
+.tipbox{margin-top:16px;background:var(--accent-soft);border-radius:14px;padding:12px 14px;text-align:right;font-size:15px}
+.tipbox b{color:var(--accent)}
+.share{margin-top:22px}
+.share .lbl{font-size:14px;color:var(--muted);margin-bottom:10px}
+.sharerow{display:flex;gap:8px}
+.sharerow .btn{min-height:52px;font-size:15px;padding:10px 8px}
+.wa{background:#25D366;color:#fff}
+.fb{background:#1877F2;color:#fff}
+.cp{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.toast{
+  position:fixed;inset-inline:0;bottom:26px;margin:auto;width:max-content;max-width:80%;
+  background:#2A1A12;color:#fff;font-size:14px;padding:10px 18px;border-radius:99px;
+  opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s;pointer-events:none;z-index:9
+}
+.toast.on{opacity:1;transform:translateY(0)}
+.foot{margin-top:auto;padding-top:26px;text-align:center;font-size:12.5px;color:var(--muted)}
+.foot a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M11 24h34v12a17 17 0 0 1-17 17h0a17 17 0 0 1-17-17V24Z" fill="currentColor"/><path d="M45 28h5a8 8 0 0 1 0 16h-5" fill="none" stroke="currentColor" stroke-width="4"/><path d="M19 12c0 4 4 4 4 8M29 9c0 4 4 4 4 8M39 12c0 4 4 4 4 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+    <span>اختبار القهوة</span>
+  </div>
+
+  <section class="screen on" id="s-intro">
+    <div class="hero">
+      <svg class="cup" viewBox="0 0 64 64" aria-hidden="true"><path d="M11 24h34v12a17 17 0 0 1-17 17h0a17 17 0 0 1-17-17V24Z" fill="currentColor"/><path d="M45 28h5a8 8 0 0 1 0 16h-5" fill="none" stroke="currentColor" stroke-width="4"/><path d="M19 12c0 4 4 4 4 8M29 9c0 4 4 4 4 8M39 12c0 4 4 4 4 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <h1>إنت شبه أنهي نوع قهوة؟</h1>
+      <p>٦ أسئلة سريعة، والنتيجة تطلعلك في نص دقيقة. من غير تسجيل ولا انتظار.</p>
+    </div>
+    <button class="btn wide" id="start" type="button">يلا نبدأ</button>
+    <p class="note">نموذج تجريبي — لسه تحت التجربة.</p>
+  </section>
+
+  <section class="screen" id="s-quiz">
+    <div class="progress">
+      <span id="qcount">سؤال ١ من ٦</span>
+      <span class="bar"><i id="barfill" style="width:0%"></i></span>
+    </div>
+    <div class="qcard">
+      <h2 id="qtext"></h2>
+      <div class="opts" id="opts"></div>
+      <button class="back" id="back" type="button">→ رجوع للسؤال اللي فات</button>
+    </div>
+  </section>
+
+  <section class="screen" id="s-result">
+    <div class="result">
+      <svg class="cup" viewBox="0 0 64 64" aria-hidden="true"><path d="M11 24h34v12a17 17 0 0 1-17 17h0a17 17 0 0 1-17-17V24Z" fill="currentColor"/><path d="M45 28h5a8 8 0 0 1 0 16h-5" fill="none" stroke="currentColor" stroke-width="4"/><path d="M19 12c0 4 4 4 4 8M29 9c0 4 4 4 4 8M39 12c0 4 4 4 4 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <div class="kicker">نتيجتك</div>
+      <h1 id="rtitle"></h1>
+      <div class="tag" id="rtag"></div>
+      <p class="desc" id="rdesc"></p>
+      <div class="tipbox" id="rtip"></div>
+    </div>
+    <div class="share">
+      <div class="lbl">ابعت نتيجتك لصحابك:</div>
+      <div class="sharerow">
+        <a class="btn wa" id="shwa" href="#" rel="nofollow">واتساب</a>
+        <a class="btn fb" id="shfb" href="#" rel="nofollow">فيسبوك</a>
+        <button class="btn cp" id="shcp" type="button">نسخ اللينك</button>
+      </div>
+      <a class="btn ghost small wide" id="again" href="/">اعمل الاختبار تاني</a>
+    </div>
+    <p class="note">نموذج تجريبي — لسه تحت التجربة.</p>
+  </section>
+
+  <div class="foot">اختبار القهوة — <span id="footyear">2026</span></div>
+</div>
+<div class="toast" id="toast">اتنسخ اللينك</div>
+<script>
+const DATA = {"results":[{"slug":"espresso","name":"الإسبريسو","tag":"مركّز، سريع، ومن غير لف ودوران","desc":"إنت بتخلص اللي وراك قبل ما الناس تصحى. كلامك قليل ومظبوط، ولو حد محتاج حل بسرعة بيجيلك إنت. بس خد بالك: مش كل حاجة في الدنيا محتاجة سرعتك.","tip":"سيب نص ساعة في يومك من غير خطة ولا هدف.","share":"طلعت الإسبريسو: مركّز وسريع ومن غير لف ودوران. وإنت شبه إيه؟"},{"slug":"turki","name":"القهوة التركي","tag":"أصيل، مزاج، وحكايات طويلة","desc":"إنت من الناس اللي بيفضلوا الحواري على الشارع الواسع. بتحب اللي له طعم وقديم، وبتفتكر تفاصيل الناس نسيتها. اللي يقعد معاك مرة بيرجع تاني.","tip":"احكي حكايتك لحد جديد الأسبوع ده.","share":"طلعت القهوة التركي: أصيل ومزاج وحكايات طويلة. وإنت شبه إيه؟"},{"slug":"latte","name":"اللاتيه","tag":"هادي، لطيف، ومظبوط","desc":"إنت الشخص اللي بيهدّي الأوضة لما يدخل. بتسمع أكتر ما بتتكلم، وبتلاقي حل وسط من غير ما حد يزعل. بس ساعات بتأجل حاجتك إنت.","tip":"قول رأيك مرة النهارده من غير ما تلف حولينه.","share":"طلعت اللاتيه: هادي ولطيف ومظبوط. وإنت شبه إيه؟"},{"slug":"cappuccino","name":"الكابتشينو","tag":"نشيط، خفيف، وبيعمل جو","desc":"إنت اللي بيقترح الخروجة وبيخلي اليوم أحلى. طاقتك بتعدّي على اللي حواليك، والناس بتحب تقعد معاك. بس محتاج حد يهدّيك ساعة كمان.","tip":"خد ساعة هدوء لوحدك النهارده.","share":"طلعت الكابتشينو: نشيط وخفيف وبعمل جو. وإنت شبه إيه؟"},{"slug":"sada","name":"القهوة السادة","tag":"بسيط، محترم، ومش بيتغير","desc":"إنت راجل مبدأ. بتحب الحاجة زي ما هي، من غير زيادة ولا ديكور. الناس بتعرف تقراك على طول، وده أندر حاجة في الزمن ده.","tip":"جرّب حاجة جديدة المرة الجاية، ولو صغيرة.","share":"طلعت القهوة السادة: بسيط ومحترم ومش بيتغير. وإنت شبه إيه؟"},{"slug":"mocha","name":"الموكا","tag":"حلو زيادة، وقلبك طفل","desc":"إنت بتحب الحلو في كل حاجة، وبتلاقي بهجة في تفاصيل صغيرة. اللي معاك بيضحك، وبيفضل فاكر اليوم ده.","tip":"خد حاجة حلوة لنفسك النهارده من غير مناسبة.","share":"طلعت الموكا: حلو زيادة وقلبي طفل. وإنت شبه إيه؟"}],"questions":[{"q":"أول حاجة تعملها الصبح؟","a":[{"t":"أقوم على طول وأجري على شغلي","w":{"espresso":2,"cappuccino":1}},{"t":"أقعد على الشباك أشرب حاجة سخنة وأتأمل","w":{"latte":2,"turki":1}},{"t":"أدور على حاجة حلوة آكلها","w":{"mocha":2}},{"t":"أتصل بصاحبي وأقول له إيه الأخبار","w":{"cappuccino":2,"sada":1}}]},{"q":"صحابك بيقولوا عليك إيه؟","a":[{"t":"محدش يفهمك غير لما يقعد معاك","w":{"turki":2}},{"t":"مش بتضيع وقت","w":{"espresso":2}},{"t":"بتسمع أكتر ما بتتكلم","w":{"latte":2,"sada":1}},{"t":"في أي حتة تعمل جو","w":{"cappuccino":2,"mocha":1}}]},{"q":"آخر مرة زعلت، عملت إيه؟","a":[{"t":"مشيت لوحدي وسبت الناس","w":{"latte":2,"sada":1}},{"t":"قعدت أتكلم مع حد قريب ليّا لحد ما فضفضت","w":{"turki":2}},{"t":"اشتغلت في حاجة لحد ما نسيت","w":{"espresso":2}},{"t":"خرجت مع صحابي وعملنا حاجة تضحك","w":{"cappuccino":2,"mocha":1}}]},{"q":"لو بتحب القهوة، بتفضّلها إزاي؟","a":[{"t":"سادة من غير سكر","w":{"sada":2}},{"t":"تركي على النار، ولو فيها وش مش مشكلة","w":{"turki":2}},{"t":"إسبريسو صغير وأنا ماشي","w":{"espresso":2}},{"t":"لبن وشوكولاتة وكل حاجة","w":{"mocha":2,"latte":1}}]},{"q":"لو معاك يوم كامل فاضي؟","a":[{"t":"أخلص كل الحاجات المعلقة من زمان","w":{"espresso":2,"sada":1}},{"t":"أقعد مع أهلي وأحكي حكايات","w":{"turki":2}},{"t":"أخرج مع صحابي نضحك","w":{"cappuccino":2,"mocha":1}},{"t":"أقعد في هدوء لوحدي أسمع حاجة","w":{"latte":2}}]},{"q":"لو حد قالك «إنت غريب»، هترد إيه؟","a":[{"t":"أنا مش غريب، أنا واضح","w":{"sada":2,"espresso":1}},{"t":"كل الناس غريبة، بس اللي يعرفك يفتكرك","w":{"turki":2}},{"t":"غريب بس لطيف","w":{"latte":2}},{"t":"غريب وجميل، عايز حاجة حلوة؟","w":{"mocha":2,"cappuccino":1}}]}]};
+const R = DATA.results, Q = DATA.questions;
+const el = id => document.getElementById(id);
+let idx = 0, picks = [], code = '';
+
+function randCode(){ const a='abcdefghijkmnpqrstuvwxyz23456789'; let s=''; for(let i=0;i<5;i++) s+=a[Math.floor(Math.random()*a.length)]; return s; }
+function show(name){ ['s-intro','s-quiz','s-result'].forEach(k=>el(k).classList.toggle('on', k==='s-'+name)); window.scrollTo(0,0); }
+
+function start(){ idx=0; picks=[]; code=randCode(); show('quiz'); renderQ(); }
+
+function renderQ(){
+  const q = Q[idx];
+  el('qcount').textContent = 'سؤال ' + (idx+1) + ' من ' + Q.length;
+  el('barfill').style.width = (idx / Q.length * 100) + '%';
+  el('qtext').textContent = q.q;
+  const box = el('opts'); box.textContent = '';
+  q.a.forEach((opt,i)=>{
+    const b = document.createElement('button');
+    b.type='button'; b.className='opt'; b.textContent = opt.t;
+    b.addEventListener('click', ()=>pick(i));
+    box.appendChild(b);
+  });
+  el('back').style.visibility = idx===0 ? 'hidden' : 'visible';
+  window.scrollTo(0,0);
+}
+
+function pick(i){
+  picks[idx] = i;
+  if(idx < Q.length-1){ idx++; renderQ(); }
+  else { el('barfill').style.width='100%'; showResult(); }
+}
+
+function tally(){
+  const s = {}; R.forEach(r=>s[r.slug]=0);
+  picks.forEach((p,i)=>{ const w = Q[i].a[p].w; for(const k in w) s[k] += w[k]; });
+  let best = R[0], bv = -1;
+  R.forEach(r=>{ if(s[r.slug] > bv){ bv = s[r.slug]; best = r; } });
+  return best;
+}
+
+function showResult(){
+  const r = tally();
+  el('rtitle').textContent = 'إنت شبه ' + r.name;
+  el('rtag').textContent = r.tag;
+  el('rdesc').textContent = r.desc;
+  el('rtip').innerHTML = '<b>نصيحة:</b> ' + r.tip;
+  const link = location.origin + '/r/' + r.slug + '/' + code;
+  el('shwa').href = 'https://wa.me/?text=' + encodeURIComponent(r.share + ' ' + link);
+  el('shfb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(link);
+  el('shcp').onclick = async () => {
+    try { await navigator.clipboard.writeText(link); }
+    catch(e){ const t=document.createElement('textarea'); t.value=link; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+    const toast = el('toast'); toast.classList.add('on'); setTimeout(()=>toast.classList.remove('on'), 1600);
+  };
+  try { history.replaceState(null, '', '/r/' + r.slug + '/' + code); } catch(e){}
+  show('result');
+}
+
+el('start').addEventListener('click', start);
+el('back').addEventListener('click', ()=>{ if(idx>0){ idx--; renderQ(); } });
+el('footyear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
